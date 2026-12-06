@@ -1,19 +1,23 @@
 export const SKILLS: Record<string, string[]> = {
-  Language: ["PHP", "TypeScript", "JavaScript", "Python"],
-  Frontend: ["React", "Next.js", "Astro", "Tailwind CSS", "Bootstrap"],
-  Backend: ["Laravel", "Node.js", "Express", "REST APIs"],
-  Database: ["MySQL", "PostgreSQL", "MongoDB", "Redis"],
-  DevOps: ["Docker", "Kubernetes", "AWS", "CI/CD"],
-  Tools: ["Git", "Linux"],
-  Design: ["Figma"],
+  Language: ["PHP", "JavaScript", "TypeScript"],
+  Backend: ["Laravel", "Node.js", "Express", "NestJS", "Magento", "REST APIs", "GraphQL", "Socket.IO"],
+  Frontend: ["Next.js", "React", "Vue.js", "Astro", "Alpine.js", "Tailwind CSS", "shadcn/ui", "Laravel Blade"],
+  Mobile: ["React Native"],
+  Integrations: ["Odoo", "Paymob", "Tabby", "UrbanPiper", "Firebase", "Webhooks"],
+  Database: ["MySQL", "PostgreSQL", "Redis", "MongoDB", "OpenSearch", "Meilisearch"],
+  DevOps: ["Docker", "Kubernetes", "GitHub Actions", "Coolify", "Laravel Forge", "AWS", "Hetzner", "Nginx", "Linux"],
+  Monitoring: ["Grafana", "Loki", "Sentry", "Laravel Nightwatch"],
+  Testing: ["Unit", "Integration", "Smoke", "Load (k6)"],
 };
 
 export const CATEGORY_ICONS: Record<string, string> = {
   Language: "{}",
-  Frontend: "</>",
   Backend: "</>",
+  Frontend: "</>",
+  Mobile: "📱",
+  Integrations: "⇄",
   Database: "DB",
   DevOps: "⎈",
-  Tools: "⚙",
-  Design: "◆",
+  Monitoring: "◉",
+  Testing: "✓",
 };

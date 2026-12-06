@@ -5,7 +5,7 @@ import { SITE } from "../data/site";
 <footer class="border-t border-term-border py-6">
   <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3">
     <div class="text-xs text-term-fg-muted font-mono">
-      <span class="text-term-green">{SITE.name.toLowerCase()}@portfolio</span>
+      <span class="text-term-green">{SITE.name.toLowerCase().replace(/\s+/g, "")}@portfolio</span>
       <span class="mx-1">:</span>
       <span class="text-term-blue">~</span>
       <span class="mx-1">$</span>

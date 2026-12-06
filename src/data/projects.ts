@@ -8,33 +8,45 @@ export interface Project {
 
 export const PROJECTS: Project[] = [
   {
-    title: "CloudDeploy",
+    title: "El Abd Call-Center App",
     description:
-      "A self-hosted CI/CD platform with real-time pipeline monitoring, rollback support, and multi-cloud deployment targets.",
-    tech: ["Go", "React", "Docker", "Kubernetes", "PostgreSQL"],
-    liveUrl: "https://example.com",
-    repoUrl: "https://github.com",
+      "Built end to end for one of Egypt's best-known confectionery chains: a Magento GraphQL module with a Next.js frontend that lets call-center agents create orders and track orders from every channel.",
+    tech: ["Next.js", "Magento", "GraphQL"],
   },
   {
-    title: "DataStream",
+    title: "El Abd Delivery Management System",
     description:
-      "Real-time data pipeline engine capable of processing 100k+ events/sec with pluggable transforms and sinks.",
-    tech: ["Rust", "Apache Kafka", "WebSockets", "TypeScript"],
-    repoUrl: "https://github.com",
+      "Building the full backend of a delivery system that receives ready orders from Magento, assigns them to available drivers, and tracks each driver's orders and delivery status.",
+    tech: ["Laravel", "Magento"],
   },
   {
-    title: "CodeRev",
+    title: "El Abd Talabat & Payments Integration",
     description:
-      "AI-powered code review assistant that analyzes PRs for bugs, performance issues, and style violations.",
-    tech: ["Python", "FastAPI", "OpenAI", "React", "Redis"],
-    liveUrl: "https://example.com",
-    repoUrl: "https://github.com",
+      "Integrated UrbanPiper to sync El Abd's menu to Talabat and receive Talabat orders, plus Paymob for online payments.",
+    tech: ["UrbanPiper", "Talabat", "Paymob", "Webhooks"],
   },
   {
-    title: "Vault",
+    title: "Odoo Integration for an Invoicing SaaS",
     description:
-      "End-to-end encrypted secrets manager with CLI, API, and web UI for teams and organizations.",
-    tech: ["TypeScript", "Node.js", "MongoDB", "Encryption", "React"],
-    repoUrl: "https://github.com",
+      "Owned the Odoo integration end to end for a Saudi invoicing SaaS marketplace, building two-way invoice sync that removed manual data entry for merchants. One of 6+ integrations I built there, alongside Qoyod, Daftra, Zid and loyalty-points platforms.",
+    tech: ["Odoo", "Qoyod", "Daftra", "Zid"],
+  },
+  {
+    title: "AWS to Hetzner Migration Tool",
+    description:
+      "Built a CLI tool that automated migrating 90+ client projects from AWS to Hetzner, with servers managed through Laravel Forge.",
+    tech: ["CLI", "AWS", "Hetzner", "Laravel Forge", "Linux"],
+  },
+  {
+    title: "Real-Estate Auction Platform",
+    description:
+      "Built the entire backend solo: auction management, bid processing, automatic auction closing, and live bidding through a shared Socket.IO service that pushes bid updates to every participant in real time.",
+    tech: ["Socket.IO", "Real-time"],
+  },
+  {
+    title: "Sonic: Scooter Rental App",
+    description:
+      "Developed backend APIs in a team building a live scooter-rental app, integrating real-time location data from IoT tracking devices on the scooters.",
+    tech: ["REST APIs", "IoT"],
   },
 ];

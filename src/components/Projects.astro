@@ -6,13 +6,13 @@ import TermDivider from "./TermDivider.astro";
 ---
 <TermDivider command="projects" />
 
-<Section id="projects" title="Featured Work" description="Open-source projects and tools I've built from the ground up.">
+<Section id="projects" title="Featured Work" description="Production systems I've built for clients and employers.">
   <div class="grid md:grid-cols-2 gap-4">
     {PROJECTS.map((project) => (
       <div class="terminal-window rounded-sm group">
         <div class="px-4 py-2 border-b border-term-border text-xs text-term-fg-muted flex items-center justify-between" style="background: var(--color-term-bg-card);">
           <span>
-            <span class="text-term-green">├──</span> <span class="text-term-cyan">{project.title.toLowerCase().replace(/\s+/g, "-")}</span>
+            <span class="text-term-green">├──</span> <span class="text-term-cyan">{project.title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}</span>
           </span>
           <div class="flex gap-1.5">
             {project.repoUrl && (

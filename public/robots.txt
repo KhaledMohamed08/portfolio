@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://khaled.dev/sitemap-index.xml
+Sitemap: https://khaledmohamed.com/sitemap-index.xml

@@ -14,7 +14,7 @@ export interface Props {
 const { title = SITE.title, description = SITE.description, image = "/og-image.png" } = Astro.props;
 const url = `https://${SITE.domain}`;
 
-const socialUrls = SOCIAL_LINKS.filter((l) => l.platform !== "email" && l.platform !== "phone").map((l) => l.url);
+const socialUrls = SOCIAL_LINKS.filter((l) => l.platform !== "email" && l.platform !== "phone" && l.platform !== "whatsapp").map((l) => l.url);
 
 const structuredData = JSON.stringify({
   "@context": "https://schema.org",
@@ -23,7 +23,14 @@ const structuredData = JSON.stringify({
   url,
   image: `${url}${image}`,
   sameAs: socialUrls,
-        jobTitle: SITE.jobTitle,
+  jobTitle: SITE.jobTitle,
+  description: SITE.description,
+  email: `mailto:${SITE.email}`,
+  address: { "@type": "PostalAddress", addressLocality: "Cairo", addressCountry: "EG" },
+  knowsAbout: [
+    "Laravel", "PHP", "Node.js", "Next.js", "Magento", "Odoo integration",
+    "Payment gateway integration", "REST APIs", "GraphQL", "Docker", "Kubernetes", "DevOps",
+  ],
 });
 ---
 
@@ -181,6 +188,7 @@ const structuredData = JSON.stringify({
         { id: "hero", icon: "🏠", label: "Go to Home", shortcut: "g g" },
         { id: "services", icon: "◇", label: "Go to Services", shortcut: "g s" },
         { id: "skills", icon: "{}", label: "Go to Skills", shortcut: "g k" },
+        { id: "projects", icon: "▶", label: "Go to Projects", shortcut: "g w" },
         { id: "cv", icon: "📄", label: "Go to CV", shortcut: "g c" },
         { id: "contact", icon: "✉", label: "Go to Contact", shortcut: "g t" },
         { id: "theme", icon: "☀", label: "Toggle Theme", shortcut: "g h" },
@@ -285,7 +293,7 @@ const structuredData = JSON.stringify({
       });
 
       // ── Keyboard navigation (j/k/gg/G) ──────────────────────────────
-      const secIds = ["hero", "services", "skills", "cv", "contact"];
+      const secIds = ["hero", "services", "skills", "projects", "cv", "contact"];
 
       function getSectionEls() {
         return secIds.map((id) => document.getElementById(id)).filter(Boolean);

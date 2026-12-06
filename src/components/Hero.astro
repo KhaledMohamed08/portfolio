@@ -14,7 +14,7 @@ import Icon from "./Icon.astro";
           <span class="terminal-titlebar-dot yellow"></span>
           <span class="terminal-titlebar-dot green"></span>
         </div>
-        <span class="text-[11px] sm:text-xs">{SITE.name.toLowerCase()}@portfolio:~$</span>
+        <span class="text-[11px] sm:text-xs">{SITE.name.toLowerCase().replace(/\s+/g, "")}@portfolio:~$</span>
         <span class="w-14"></span>
       </div>
 
@@ -46,10 +46,10 @@ import Icon from "./Icon.astro";
 
         <div class="border-l-2 border-term-green pl-4 mb-8" id="about-text" style="opacity: 0;">
           <p class="text-sm sm:text-base text-term-fg-muted leading-relaxed">
-            I build performant, scalable full-stack applications with modern technologies.
+            I build backend systems, integrations, and full-stack web and mobile apps.
           </p>
           <p class="text-sm sm:text-base text-term-fg-muted leading-relaxed">
-            Passionate about clean code, system design, and developer experience.
+            3+ years shipping for clients in Egypt and Saudi Arabia. Open to full-time roles, remote work, and freelance projects.
           </p>
         </div>
 

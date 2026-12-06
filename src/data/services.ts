@@ -7,51 +7,99 @@ export interface Service {
 
 export const SERVICES: Service[] = [
   {
-    title: "Web Development",
+    title: "Web & API Development",
     description:
-      "End-to-end web applications built with modern frameworks and best practices — from landing pages to complex SaaS platforms.",
+      "Full-stack web applications and backend APIs, from admin dashboards and SaaS platforms to ordering and booking systems.",
     icon: "</>",
     features: [
-      "Responsive SPAs & SSR apps",
+      "Laravel, Node.js & NestJS backends",
       "REST & GraphQL APIs",
-      "Authentication & authorization",
-      "Performance optimization",
+      "Next.js, React & Vue frontends",
+      "Real-time features with Socket.IO",
     ],
   },
   {
-    title: "Mobile & Cross-Platform",
+    title: "Mobile App Development",
     description:
-      "Native-feeling mobile applications for iOS and Android using React Native and modern tooling.",
+      "Cross-platform mobile apps for iOS and Android from a single codebase, connected to your backend and ready for the stores.",
     icon: "📱",
     features: [
-      "Cross-platform apps",
+      "React Native apps for iOS & Android",
       "Push notifications",
-      "Offline-first architecture",
-      "App store deployment",
+      "Offline-first apps that sync when back online",
+      "App Store & Google Play deployment",
     ],
   },
   {
-    title: "Cloud Infrastructure",
+    title: "Third-Party Integrations",
     description:
-      "Scalable, secure cloud architecture on AWS, GCP, or self-hosted — including CI/CD pipelines and container orchestration.",
+      "Connecting your platform to the systems your business already runs on, so data syncs automatically instead of by hand.",
+    icon: "⇄",
+    features: [
+      "ERPs: Odoo, Qoyod, Daftra",
+      "Payments: Paymob, Tabby",
+      "Delivery & e-commerce: Talabat (UrbanPiper), Zid, Magento",
+      "Webhooks & two-way data sync",
+    ],
+  },
+  {
+    title: "DevOps & Deployment",
+    description:
+      "Reliable deployments and infrastructure, from a single VPS to Kubernetes, with CI/CD pipelines that ship every change safely.",
     icon: "☁",
     features: [
       "Docker & Kubernetes",
-      "CI/CD automation",
-      "Infrastructure as Code",
-      "Monitoring & alerting",
+      "CI/CD with GitHub Actions",
+      "Coolify & Laravel Forge",
+      "AWS & Hetzner servers",
+    ],
+  },
+  {
+    title: "Monitoring & Server Migration",
+    description:
+      "Visibility into how your apps behave in production, and safe moves between hosting providers.",
+    icon: "◇",
+    features: [
+      "Grafana & Loki dashboards and logs",
+      "Error tracking with Sentry & Laravel Nightwatch",
+      "Server migrations (AWS to Hetzner)",
+      "Load testing with k6",
     ],
   },
   {
     title: "Technical Consulting",
     description:
-      "Code reviews, architecture audits, tech stack selection, and mentoring for engineering teams.",
-    icon: "◇",
+      "A second pair of eyes on your system before it becomes expensive to change.",
+    icon: "◆",
     features: [
-      "Architecture review",
-      "Code quality audits",
-      "Team mentoring",
+      "Architecture & code reviews",
+      "Performance audits",
+      "Tech stack selection",
       "Migration planning",
+    ],
+  },
+  {
+    title: "UI/UX Design",
+    description:
+      "Interfaces that are easy to use and ready to build, designed before a single line of code is written.",
+    icon: "◐",
+    features: [
+      "Wireframes & interactive prototypes",
+      "Web & mobile app UI",
+      "Design systems & reusable components",
+      "Redesigns of existing products",
+    ],
+  },
+  {
+    title: "SEO",
+    description:
+      "Making your site easy for search engines to find, crawl, and rank, so the right customers reach you.",
+    icon: "⌕",
+    features: [
+      "Technical SEO audits",
+      "On-page SEO & metadata",
+      "Site speed & Core Web Vitals",
+      "Structured data & sitemaps",
     ],
   },
 ];

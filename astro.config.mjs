@@ -7,7 +7,7 @@ import cloudflare from '@astrojs/cloudflare';
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://khaled.dev',
+  site: 'https://khaledmohamed.com',
   output: 'static',
   adapter: cloudflare({
     imageService: 'passthrough',
